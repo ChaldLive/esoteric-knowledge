@@ -35,6 +35,7 @@ Neither book is fully intelligible without the other. TCF provides the framework
 - [[manas]] — cosmic, systemic, and human mind
 - [[agnishvattas]] — the Solar Angels; Nirvanis who implanted the manasic spark and built the egoic lotus
 - [[kumaras]] — Sanat Kumara and the planetary embodiment of manas; the concentrated counterpart to the Agnishvattas
+- [[sanat-kumara]] — the Lord of the World; the planetary Logos in etheric incarnation, One Initiator, Silent Watcher
 - [[antahkarana]] — the rainbow bridge; the practical architecture of the path
 - [[egoic-ray]] — the soul ray and solar fire
 - [[thought-elementals]] — thought-forms and their builders

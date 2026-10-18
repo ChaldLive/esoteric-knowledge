@@ -56,7 +56,7 @@ The arrival had a long run-up. Bailey describes it as gestation rather than a su
 
 Bailey compares this sequence to embryonic development: "the first three rounds and the two succeeding root-races in this chain correspond to the period prior to birth; and … His coming in the fourth round with the subsequent awakening of manas in the human units find their analogy in the awakening of the life principle in the unborn infant at the fourth month" (TCF, ~12830–12832). A second analogy is the Ego "taking hold" of a human being at seven, at adolescence and at twenty-one (TCF, ~12665–12669). On this reading the arrival is a Heavenly Man taking firmer hold of His own body of manifestation.
 
-> **Not in these sources:** The familiar figure of "eighteen million years ago" does not appear anywhere in `raw/`. It comes from other Bailey and Theosophical texts (e.g. *Initiation, Human and Solar*), which are not in this archive. These sources date the event only in terms of cycles.
+> **A date in years:** TCF gives one figure. The Rod of Initiation "was brought by the Lord of the World when He took form and came to our planet **eighteen million years ago**" (TCF, ~7127–7128). It appears only once, in the section on the Rods of Power, not in "The Factor of Manas."
 
 ---
 
@@ -281,7 +281,7 @@ These correspondences are the *macrocosm–microcosm* method applied to this one
 
 ### Librarian's flags
 
-1. **The date.** No date in years appears in `raw/`. Any figure such as "18 million years" must be cited to a source outside this archive.
+1. **The date.** The only date in years is "eighteen million years ago" (TCF, ~7128), and it is given in passing. "The Factor of Manas" itself dates the event only in cycle terms.
 2. **"Our Earth should now be in her fifth round"** (TCF, ~13441). This conflicts with the repeated statement elsewhere that we are in the fourth round (e.g. ~12828, ~12899). It may be an error in the original, a garbled OCR line, or a deliberately occult wording. The text does not settle which.
 3. **An origin story in a different register.** *Discipleship in the New Age* Vol. II says the Lord of the World's "original, creative meditation" goes back "to the darkest night of the time when He decided to create this planet of ours for strictly redemptive purposes" (DINA II, ~6493–6495). This presents Sanat Kumara as the *creator* of the planet, not as one who *arrived* on it in Lemurian days. TCF's own wording ("Sanat Kumara is the planetary logos yet He is not") leaves room for both accounts, since the Logos and His Avatar are distinct but identified. The relation between the two accounts is not worked out in the sources.
 4. **"Venus" is used loosely even after the correction.** Bailey still writes "came from Venus" after explaining that the origin was the Venus *chain*. Read each use carefully.
@@ -294,7 +294,7 @@ These correspondences are the *macrocosm–microcosm* method applied to this one
 | Question | Answer in the sources |
 |---|---|
 | **What** | The coming, "in bodily Presence," of the Lords of the Flame. It was "literally the coming of the Avatar," the planetary Logos taking an etheric-physical vehicle as Sanat Kumara |
-| **When** | Fourth round, fourth chain, fourth globe, third (Lemurian) root-race, around its middle. Prepared from the second and third rounds |
+| **When** | Fourth round, fourth chain, fourth globe, third (Lemurian) root-race, around its middle; "eighteen million years ago" (TCF, ~7128). Prepared from the second and third rounds |
 | **From where** | The Venus *chain* of the Earth scheme, entering via the Venus (second) *globe*, under an alignment with the Venus *scheme*. Not, in a simple sense, from the planet Venus |
 | **Why** | Venusian radiation on the buddhic plane; a triangle of logoic kundalini; the polarity and "old debt" between the two Heavenly Men; Venus's earlier victory over matter; an experiment in intensive culture. Not a more advanced humanity helping a lesser one |
 | **Who** | 105 Kumaras: Sanat Kumara plus 104. Organised as 3 × 35 (head, heart and throat centres, which are the three departments) and as seven ray groups. The three Buddhas of Activity stand closest to Him |

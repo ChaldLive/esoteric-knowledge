@@ -70,6 +70,7 @@ The "two Kumaras Who fell" are named only obliquely, through the colour-symbolis
 
 ## Threads to Follow
 
+- The First Kumara in full → [[sanat-kumara]]
 - The diffuse, individual-scale counterpart of this same principle → [[agnishvattas]]
 - The mind principle both embody at different scales → [[manas]]
 - The process Sanat Kumara presides over as One Initiator → [[initiation]]
