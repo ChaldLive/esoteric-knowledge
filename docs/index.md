@@ -73,6 +73,7 @@ Neither book is fully intelligible without the other. TCF provides the framework
 - [The Unfolding of the Egoic Petals](outputs/egoic-petals-unfoldment.md) — structure, characteristics, and temporal arc of the twelve-petal causal body; from individualisation to the fourth initiation
 - [Agnishvattas: Arrival and Destiny](outputs/agnishvattas-arrival-and-destiny.md) — the Solar Angels; why they came, what they built, where they go
 - [Agnishvattas and Kumaras: Two Orders of Manas](outputs/agnishvattas-and-kumaras.md) — the diffuse and the concentrated embodiment of mind, compared
+- [The Arrival of the Kumaras](outputs/kumaras-arrival.md) — the coming of the Lords of the Flame in Lemurian days: when, from which "Venus," why, who, how, and what followed
 - [Antahkarana: Building the Bridge](outputs/antahkarana-building-the-bridge.md) — the science of the rainbow bridge
 - [Parallel Evolutions and the Antahkarana](outputs/parallel-evolutions-and-antahkarana.md)
 - [Six Stages of Discipleship and Their Correlation with Initiation](outputs/six-stages-of-discipleship-and-initiation.md) — the disciple's changing mode of contact with the Master, mapped against the initiatory ladder
