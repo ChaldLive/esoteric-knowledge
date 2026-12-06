@@ -1,6 +1,17 @@
 ---
 title: Kumaras
-tags: [kumaras, sanat-kumara, manas, shamballa, planetary-logos, manasaputras, fifth-hierarchy, buddhas-of-activity, initiation]
+tags:
+  [
+    kumaras,
+    sanat-kumara,
+    manas,
+    shamballa,
+    planetary-logos,
+    manasaputras,
+    fifth-hierarchy,
+    buddhas-of-activity,
+    initiation,
+  ]
 sources: [alice-bailey-treatise-on-cosmic-fire.txt]
 status: draft
 ---
